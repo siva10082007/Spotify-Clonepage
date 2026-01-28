@@ -1,0 +1,144 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: linear-gradient(to bottom, #1a1a1a, #000);
+  color: white;
+}
+
+.app {
+  padding: 15px;
+  padding-bottom: 140px;
+}
+
+/* Filters */
+.filters {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.pill {
+  align-items: center;
+  padding: 8px 16px;
+  border-radius: 20px;
+  background: #2a2a2a;
+  font-size: 14px;
+}
+
+.pill.active {
+  background: #1db954;
+  color: black;
+  font-weight: bold;
+}
+
+/* Recent Grid */
+.recent-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.recent-card {
+  display: flex;
+  align-items: center;
+  background: #2a2a2a;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.recent-card img {
+  width: 60px;
+  height: 60px;
+}
+
+.recent-card span {
+  padding-left: 10px;
+  font-size: 14px;
+}
+
+/* Section Title */
+h2 {
+  margin: 15px 0 10px;
+}
+
+/* Horizontal Scroll */
+.horizontal-scroll {
+  display: flex;
+  gap: 15px;
+  overflow-x: auto;
+}
+
+.mix-card {
+  min-width: 140px;
+}
+
+.mix-card img {
+  width: 140px;
+  height: 140px;
+  border-radius: 8px;
+}
+
+.mix-card p {
+  font-size: 13px;
+  margin-top: 6px;
+}
+
+/* Player */
+.player {
+  position: fixed;
+  bottom: 60px;
+  left: 10px;
+  right: 10px;
+  background: #2a2a2a;
+  border-radius: 10px;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+}
+
+.player img {
+  width: 45px;
+  height: 45px;
+  border-radius: 5px;
+}
+
+.song-info {
+  flex: 1;
+  padding: 0 10px;
+}
+
+.song {
+  font-size: 14px;
+}
+
+.artist {
+  font-size: 12px;
+  color: gray;
+}
+
+
+.play-btn {
+  background: #1db954;
+  border: none;
+  border-radius: 50%;
+  width: 35px;
+  height: 35px;
+  font-size: 16px;
+}
+
+/* Bottom Nav */
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background: black;
+  display: flex;
+  justify-content: space-around;
+  padding: 8px 0;
+}
